@@ -7,4 +7,6 @@ Continuous cloud recording for CCTV cameras, as a backup for the local DVR/NVR.
 - Multiple customers, with isolation and access roles.
 - Automatic retention and daily report.
 
+Architecture diagrams: [`architecture/`](architecture).
+
 Status: planning.
